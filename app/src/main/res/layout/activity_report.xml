@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/pawspal_cream"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <!-- Header: Back Button + Title -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="10dp">
+
+            <ImageButton
+                android:id="@+id/btnBack"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:src="@drawable/ic_arrow_back"
+                android:background="@drawable/back_button_bg"
+                android:contentDescription="Back"
+                android:scaleType="centerInside"
+                android:padding="9dp"
+                android:elevation="2dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Report an Animal 🐾"
+                android:textSize="21sp"
+                android:textStyle="bold"
+                android:textColor="@color/pawspal_dark"
+                android:layout_marginStart="12dp"/>
+
+        </LinearLayout>
+
+        <!-- Subtitle -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Help us locate and care for stray animals."
+            android:textSize="13sp"
+            android:textColor="@color/pawspal_grey"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Username -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Your Name"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="@color/pawspal_dark"
+            android:layout_marginBottom="6dp"/>
+
+        <EditText
+            android:id="@+id/etUsername"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Enter your name"
+            android:padding="12dp"
+            android:textSize="14sp"
+            android:backgroundTint="@color/pawspal_rose"
+            android:inputType="textPersonName"/>
+
+        <!-- Category -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Select Report Category"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="@color/pawspal_dark"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/rgCategory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <RadioButton
+                android:id="@+id/rbNeedsHelp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="❤️ Needs Help"
+                android:textSize="14sp"
+                android:textColor="@color/pawspal_dark"
+                android:padding="10dp"
+                android:background="@color/pawspal_pink"
+                android:layout_marginBottom="7dp"/>
+
+            <RadioButton
+                android:id="@+id/rbFeedingSpot"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🍚 Feeding Spot"
+                android:textSize="14sp"
+                android:textColor="@color/pawspal_dark"
+                android:padding="10dp"
+                android:background="@color/pawspal_sage"
+                android:layout_marginBottom="7dp"/>
+
+            <RadioButton
+                android:id="@+id/rbAdoption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🏠 Up for Adoption"
+                android:textSize="14sp"
+                android:textColor="@color/pawspal_dark"
+                android:padding="10dp"
+                android:background="#F8EBD5"/>
+
+        </RadioGroup>
+
+        <!-- Description -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Animal Description"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="@color/pawspal_dark"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="6dp"/>
+
+        <EditText
+            android:id="@+id/etDescription"
+            android:layout_width="match_parent"
+            android:layout_height="110dp"
+            android:hint="Describe the animal, colour, condition and quantity..."
+            android:gravity="top|start"
+            android:padding="12dp"
+            android:textSize="14sp"
+            android:backgroundTint="@color/pawspal_rose"
+            android:inputType="textMultiLine"
+            android:maxLength="500"/>
+
+        <!-- Location -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Animal Location"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="@color/pawspal_dark"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/btnGetLocation"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="📍 Get Current Location"
+            android:textSize="14sp"
+            android:textAllCaps="false"
+            android:textColor="@color/pawspal_dark"
+            android:backgroundTint="@color/pawspal_sage"/>
+
+        <TextView
+            android:id="@+id/tvLocation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Location not detected yet"
+            android:textSize="12sp"
+            android:textColor="@color/pawspal_grey"
+            android:padding="8dp"/>
+
+        <!-- Submit Button -->
+        <Button
+            android:id="@+id/btnSubmitReport"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="Submit Report 🐾"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="@color/pawspal_rose"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="16dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

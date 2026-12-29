@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/pawspal_cream"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <!-- Header -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="8dp">
+
+            <ImageButton
+                android:id="@+id/btnBack"
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:src="@drawable/ic_arrow_back"
+                android:background="@drawable/back_button_bg"
+                android:contentDescription="Back"
+                android:scaleType="centerInside"
+                android:padding="10dp"
+                android:elevation="2dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Animal Reports 🐾"
+                android:textSize="21sp"
+                android:textStyle="bold"
+                android:textColor="@color/pawspal_dark"
+                android:layout_marginStart="12dp" />
+
+        </LinearLayout>
+
+        <!-- Subtitle -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Keep track of reported animals and their details."
+            android:textSize="13sp"
+            android:textColor="@color/pawspal_grey"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Summary Card -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="125dp"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/report_summary_bg"
+            android:padding="16dp"
+            android:elevation="2dp">
+
+            <TextView
+                android:id="@+id/tvTotalReports"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0"
+                android:textSize="34sp"
+                android:textStyle="bold"
+                android:textColor="@color/pawspal_dark" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Total Animal Reports"
+                android:textSize="14sp"
+                android:textColor="@color/pawspal_dark"
+                android:layout_marginTop="3dp" />
+
+        </LinearLayout>
+
+        <!-- Recent Reports Heading -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Recent Reports 🐾"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/pawspal_dark"
+            android:layout_marginTop="26dp"
+            android:layout_marginBottom="5dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Latest animal reports from the community."
+            android:textSize="13sp"
+            android:textColor="@color/pawspal_grey"
+            android:layout_marginBottom="15dp" />
+
+        <!-- Search Bar -->
+
+        <EditText
+            android:id="@+id/etSearchReports"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="@drawable/report_search_bg"
+            android:hint="🔍  Search by username or description..."
+            android:textSize="13sp"
+            android:textColor="@color/pawspal_dark"
+            android:textColorHint="@color/pawspal_grey"
+            android:singleLine="true"
+            android:inputType="text"
+            android:paddingStart="15dp"
+            android:paddingEnd="15dp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Category Filters -->
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:scrollbars="none"
+            android:layout_marginBottom="18dp">
+
+            <LinearLayout
+                android:id="@+id/filterContainer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal" />
+
+        </HorizontalScrollView>
+
+        <!-- Report List -->
+
+        <LinearLayout
+            android:id="@+id/reportContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+        <!-- Empty Message -->
+
+        <TextView
+            android:id="@+id/tvEmptyReports"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No animal reports available yet. 🐾"
+            android:textSize="14sp"
+            android:textColor="@color/pawspal_grey"
+            android:gravity="center"
+            android:padding="28dp"
+            android:visibility="gone" />
+
+    </LinearLayout>
+
+</ScrollView>

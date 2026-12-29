@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/pawspal_cream"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="20dp">
+
+            <ImageButton
+                android:id="@+id/btnBack"
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:src="@drawable/ic_arrow_back"
+                android:background="@drawable/back_button_bg"
+                android:contentDescription="Back"
+                android:scaleType="centerInside"
+                android:padding="10dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="About Application"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@color/pawspal_dark"
+                android:layout_marginStart="12dp"/>
+
+        </LinearLayout>
+
+        <!-- Logo Section -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="190dp"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/about_logo_bg"
+            android:padding="14dp"
+            android:elevation="3dp"
+            android:layout_marginBottom="28dp">
+
+
+            <ImageView
+                android:layout_width="145dp"
+                android:layout_height="125dp"
+                android:src="@drawable/pawspal_logo"
+                android:scaleType="fitCenter"
+                android:background="@drawable/logo_frame_bg"
+                android:padding="10dp"
+                android:contentDescription="PawsPal Logo"/>
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Every Paw Deserves a Friend"
+                android:textSize="13sp"
+                android:textColor="@color/pawspal_dark"
+                android:layout_marginTop="10dp"/>
+
+        </LinearLayout>
+
+        <!-- Our Mission -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Our Mission"
+            android:textColor="@color/pawspal_dark"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="10dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="To create a caring community by connecting people through technology to locate, report and support stray animals, ensuring they receive the attention and care they deserve."
+            android:textColor="@color/pawspal_dark"
+            android:textSize="13sp"
+            android:lineSpacingExtra="5dp"
+            android:gravity="center"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:layout_marginBottom="30dp"/>
+
+        <!-- Meet Our Team -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Meet Our Team 🐾"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:textColor="@color/pawspal_dark"
+            android:gravity="center"
+            android:layout_marginBottom="18dp"/>
+
+        <!-- Member 1 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="125dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="@drawable/about_card_bg"
+            android:elevation="3dp"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp">
+
+            <ImageView
+                android:layout_width="82dp"
+                android:layout_height="96dp"
+                android:src="@drawable/ainur_photo"
+                android:scaleType="centerCrop"
+                android:background="@drawable/member_photo_bg"
+                android:clipToOutline="true"
+                android:contentDescription="Nurul Ainur Balqis"/>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginStart="14dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Project Manager / Back-End Developer"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/pawspal_dark"
+                    android:lineSpacingExtra="2dp"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Nurul Ainur Balqis Binti Mohd Zabidi"
+                    android:textSize="11sp"
+                    android:textColor="@color/pawspal_dark"
+                    android:layout_marginTop="8dp"
+                    android:lineSpacingExtra="2dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="2024419736"
+                    android:textSize="11sp"
+                    android:textColor="@color/pawspal_grey"
+                    android:layout_marginTop="5dp"/>
+
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Member 2 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="125dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="@drawable/about_card_bg"
+            android:elevation="3dp"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp">
+
+            <ImageView
+                android:layout_width="82dp"
+                android:layout_height="96dp"
+                android:src="@drawable/firyal_photo"
+                android:scaleType="centerCrop"
+                android:background="@drawable/member_photo_bg"
+                android:clipToOutline="true"
+                android:contentDescription="Firyal Humaira"/>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginStart="14dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Lead Front-End Developer / UI Designer"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/pawspal_dark"
+                    android:lineSpacingExtra="2dp"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Firyal Humaira Binti Mohd Isa"
+                    android:textSize="11sp"
+                    android:textColor="@color/pawspal_dark"
+                    android:layout_marginTop="8dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="2024699718"
+                    android:textSize="11sp"
+                    android:textColor="@color/pawspal_grey"
+                    android:layout_marginTop="5dp"/>
+
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Member 3 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="125dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="@drawable/about_card_bg"
+            android:elevation="3dp"
+            android:padding="12dp"
+            android:layout_marginBottom="28dp">
+
+            <ImageView
+                android:layout_width="82dp"
+                android:layout_height="96dp"
+                android:src="@drawable/aina_photo"
+                android:scaleType="centerCrop"
+                android:background="@drawable/member_photo_bg"
+                android:clipToOutline="true"
+                android:contentDescription="Aina Fasiha"/>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginStart="14dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Database Administrator / Systems Analyst"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/pawspal_dark"
+                    android:lineSpacingExtra="2dp"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Aina Fasiha Binti Ahmad Fadzil"
+                    android:textSize="11sp"
+                    android:textColor="@color/pawspal_dark"
+                    android:layout_marginTop="8dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="2024443996"
+                    android:textSize="11sp"
+                    android:textColor="@color/pawspal_grey"
+                    android:layout_marginTop="5dp"/>
+
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Application Website -->
+        <LinearLayout
+            android:id="@+id/btnWebsite"
+            android:layout_width="match_parent"
+            android:layout_height="68dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingStart="18dp"
+            android:paddingEnd="18dp"
+            android:background="@drawable/about_card_bg"
+            android:clickable="true"
+            android:focusable="true"
+            android:elevation="2dp"
+            android:layout_marginBottom="22dp">
+
+            <ImageView
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:src="@drawable/github_logo"
+                android:scaleType="fitCenter"
+                android:background="@drawable/github_logo_bg"
+                android:padding="10dp"
+                android:contentDescription="GitHub Logo"/>
+
+            <View
+                android:layout_width="1dp"
+                android:layout_height="38dp"
+                android:background="#FFFFFF"
+                android:layout_marginStart="14dp"
+                android:layout_marginEnd="14dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Application Website"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"/>
+
+        </LinearLayout>
+
+        <!-- Copyright -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="© 2026 PawsPal. All rights reserved."
+            android:textSize="11sp"
+            android:textColor="@color/pawspal_grey"
+            android:gravity="center"
+            android:layout_marginBottom="12dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

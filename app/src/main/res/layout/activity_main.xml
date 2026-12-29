@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/pawspal_cream">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- App Header -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:paddingBottom="24dp">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="PawsPal 🐾"
+                        android:textSize="26sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/pawspal_dark"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Every paw deserves a friend."
+                        android:textSize="12sp"
+                        android:textColor="@color/pawspal_grey"/>
+
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="42dp"
+                    android:layout_height="42dp"
+                    android:gravity="center"
+                    android:text="♡"
+                    android:textSize="26sp"
+                    android:textColor="@color/pawspal_rose"
+                    android:background="@color/pawspal_pink"/>
+
+            </LinearLayout>
+
+            <!-- Welcome Section -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Hello, Animal Lover! ♡"
+                android:textSize="21sp"
+                android:textStyle="bold"
+                android:textColor="@color/pawspal_dark"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Let's make a difference today."
+                android:textSize="14sp"
+                android:textColor="@color/pawspal_grey"
+                android:layout_marginTop="5dp"
+                android:layout_marginBottom="18dp"/>
+
+
+            <!-- Google Map Section -->
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="250dp"
+                android:layout_marginTop="5dp"
+                android:layout_marginBottom="4dp"
+                android:background="@drawable/map_border_bg"
+                android:padding="4dp"
+                android:elevation="4dp"
+                android:clipToOutline="true">
+
+                <fragment
+                    android:id="@+id/map"
+                    android:name="com.google.android.gms.maps.SupportMapFragment"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"/>
+
+            </FrameLayout>
+
+
+            <!-- Refresh Map Button -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="end"
+                android:layout_marginTop="8dp">
+
+                <Button
+                    android:id="@+id/btnRefreshMap"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:text="⟳  Refresh Map"
+                    android:textSize="12sp"
+                    android:textColor="@color/pawspal_rose"
+                    android:backgroundTint="@color/pawspal_pink"
+                    android:minHeight="0dp"
+                    android:minWidth="0dp"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"/>
+
+            </LinearLayout>
+
+
+            <!-- Categories Section -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="How can you help? 🐾"
+                android:textSize="19sp"
+                android:textStyle="bold"
+                android:textColor="@color/pawspal_dark"
+                android:layout_marginTop="24dp"
+                android:layout_marginBottom="14dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <!-- Needs Help -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="112dp"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="5dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:background="@drawable/category_help_bg"
+                    android:elevation="3dp"
+                    android:padding="8dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="❤️"
+                        android:textSize="27sp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Needs Help"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/pawspal_dark"
+                        android:layout_marginTop="6dp"/>
+
+                </LinearLayout>
+
+                <!-- Feeding Spot -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="112dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="3dp"
+                    android:layout_marginEnd="3dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:background="@drawable/category_feeding_bg"
+                    android:elevation="3dp"
+                    android:padding="8dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="🍚"
+                        android:textSize="27sp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Feeding Spot"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/pawspal_dark"
+                        android:layout_marginTop="6dp"/>
+
+                </LinearLayout>
+
+                <!-- Up for Adoption -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="112dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="5dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:background="@drawable/category_adoption_bg"
+                    android:elevation="3dp"
+                    android:padding="8dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="🏠"
+                        android:textSize="27sp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Adoption"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/pawspal_dark"
+                        android:layout_marginTop="6dp"/>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+
+            <!-- Report Banner -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="18dp"
+                android:layout_marginTop="24dp"
+                android:background="@color/pawspal_pink">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Have you spotted a stray?"
+                    android:textSize="17sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/pawspal_dark"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Let the community know and help them."
+                    android:textSize="12sp"
+                    android:textColor="@color/pawspal_grey"
+                    android:layout_marginTop="5dp"/>
+
+                <Button
+                    android:id="@+id/btnReport"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="+ Report an Animal"
+                    android:textColor="#FFFFFF"
+                    android:backgroundTint="@color/pawspal_rose"
+                    android:layout_marginTop="12dp"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <!-- Bottom Navigation -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="65dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:background="@color/pawspal_pink">
+
+        <!-- Home -->
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="⌂\nHome"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:textColor="@color/pawspal_rose"/>
+
+        <!-- Report -->
+        <TextView
+            android:id="@+id/navReport"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="＋\nReport"
+            android:textSize="13sp"
+            android:textColor="@color/pawspal_dark"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <!-- Reports -->
+        <TextView
+            android:id="@+id/navReports"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="▤\nReports"
+            android:textSize="13sp"
+            android:textColor="@color/pawspal_dark"
+            android:clickable="true"
+            android:focusable="true"/>
+
+
+        <!-- About -->
+        <TextView
+            android:id="@+id/navAbout"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="♙\nAbout"
+            android:textSize="13sp"
+            android:textColor="@color/pawspal_dark"
+            android:clickable="true"
+            android:focusable="true"/>
+
+    </LinearLayout>
+
+</LinearLayout>

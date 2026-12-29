@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="pawspal_pink">#F4DCE6</color>
+    <color name="pawspal_rose">#C97996</color>
+    <color name="pawspal_cream">#FFF8F1</color>
+    <color name="pawspal_sage">#DCEBDD</color>
+    <color name="pawspal_dark">#45323A</color>
+    <color name="pawspal_grey">#8A7D82</color>
+</resources>
